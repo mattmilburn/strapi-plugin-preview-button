@@ -1,0 +1,8 @@
+{
+  "form.button.draft": "فتح معاينة المسودة",
+  "form.button.published": "فتح العرض المباشر",
+  "form.button.copy-link": "نسخ الرابط",
+  "form.button.copy-link.draft": "نسخ رابط المعاينة",
+  "list-view.column-header": "معاينة",
+  "notification.success.link-copied": "تم نسخ الرابط إلى الحافظة"
+}

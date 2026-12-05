@@ -1,8 +1,8 @@
 {
-  "form.button.draft": "Abrir vista previa",
-  "form.button.published": "Abrir vista en vivo",
+  "form.button.draft": "Abrir vista previa del borrador",
+  "form.button.published": "Abrir vista publicada",
   "form.button.copy-link": "Copiar enlace",
   "form.button.copy-link.draft": "Copiar enlace de vista previa",
-  "list-view.column-header": "Avance",
+  "list-view.column-header": "Vista previa",
   "notification.success.link-copied": "Enlace copiado al portapapeles"
 }
